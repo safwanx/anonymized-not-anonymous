@@ -22,7 +22,7 @@
 <p align="center">
   <a href="https://brain-lab-ai.github.io/Anonymized-But-Not-Anonymous/"><strong>Project Page</strong></a> &nbsp;•&nbsp;
   <a href="https://github.com/BRAIN-Lab-AI/Anonymized-But-Not-Anonymous"><strong>Code</strong></a> &nbsp;•&nbsp;
-  <span><strong>Paper</strong> (coming soon)</span> &nbsp;•&nbsp;
+  <a href="https://openaccess.thecvf.com/content/ACCV2026/papers/Nabeel_Anonymized_but_Not_Anonymous_Multi-Cue_Identity_Leakage_in_Privacy-Preserving_Action_ACCV_2026_paper.pdf"><strong>Paper</strong></a> &nbsp;•&nbsp;
   <a href="results/README.md"><strong>Results</strong></a> &nbsp;•&nbsp;
   <a href="docs/REPRODUCING.md"><strong>Reproduction</strong></a>
 </p>
@@ -30,7 +30,7 @@
 <p align="center">
   <a href="https://github.com/BRAIN-Lab-AI/Anonymized-But-Not-Anonymous"><img src="https://img.shields.io/badge/Code-GitHub-181717?logo=github&amp;logoColor=white" alt="Code on GitHub"></a>
   <a href="https://brain-lab-ai.github.io/Anonymized-But-Not-Anonymous/"><img src="https://img.shields.io/badge/Project-Page-095255?logo=githubpages&amp;logoColor=white" alt="Project page"></a>
-  <img src="https://img.shields.io/badge/Paper-Coming_Soon-e09675" alt="Paper coming soon">
+  <a href="https://openaccess.thecvf.com/content/ACCV2026/papers/Nabeel_Anonymized_but_Not_Anonymous_Multi-Cue_Identity_Leakage_in_Privacy-Preserving_Action_ACCV_2026_paper.pdf"><img src="https://img.shields.io/badge/Paper-CVF_Open_Access-095255" alt="Paper on CVF Open Access"></a>
   <img src="https://img.shields.io/badge/ACCV-2026-132e3f" alt="ACCV 2026">
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&amp;logoColor=white" alt="Python 3.10+">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-207070" alt="MIT License"></a>
@@ -48,6 +48,7 @@
 
 ## News
 
+- **2026-12:** Paper published in the [ACCV 2026 CVF Open Access proceedings](https://openaccess.thecvf.com/content/ACCV2026/html/Nabeel_Anonymized_but_Not_Anonymous_Multi-Cue_Identity_Leakage_in_Privacy-Preserving_Action_ACCV_2026_paper.html) ([PDF](https://openaccess.thecvf.com/content/ACCV2026/papers/Nabeel_Anonymized_but_Not_Anonymous_Multi-Cue_Identity_Leakage_in_Privacy-Preserving_Action_ACCV_2026_paper.pdf), pp. 5937–5952).
 - **2026-09:** Evaluation code, protocol manifests, and saved results released.
 - **2026:** Accepted to the Asian Conference on Computer Vision (ACCV 2026).
 
@@ -275,16 +276,17 @@ Component guides: [pipeline](pipeline/README.md), [GaitBase](gait_integration/RE
 ## Citation
 
 ```bibtex
-@inproceedings{nabeel2026anonymized,
-  title     = {Anonymized but Not Anonymous: Multi-Cue Identity Leakage in
-               Privacy-Preserving Action Recognition},
+@inproceedings{Nabeel_2026_ACCV,
   author    = {Nabeel, Safwan and Alshiha, Farah and Behzad, Muzammil},
-  booktitle = {Asian Conference on Computer Vision (ACCV)},
-  year      = {2026}
+  title     = {Anonymized but Not Anonymous: Multi-Cue Identity Leakage in Privacy-Preserving Action Recognition},
+  booktitle = {Proceedings of the Asian Conference on Computer Vision (ACCV)},
+  month     = {December},
+  year      = {2026},
+  pages     = {5937-5952}
 }
 ```
 
-Metadata is also in [CITATION.cff](CITATION.cff). The official paper URL and DOI will be added when available.
+Metadata is also in [CITATION.cff](CITATION.cff). Official proceedings entry on [CVF Open Access](https://openaccess.thecvf.com/content/ACCV2026/html/Nabeel_Anonymized_but_Not_Anonymous_Multi-Cue_Identity_Leakage_in_Privacy-Preserving_Action_ACCV_2026_paper.html) ([PDF](https://openaccess.thecvf.com/content/ACCV2026/papers/Nabeel_Anonymized_but_Not_Anonymous_Multi-Cue_Identity_Leakage_in_Privacy-Preserving_Action_ACCV_2026_paper.pdf)).
 
 ## License
 
